@@ -1,6 +1,6 @@
 # PowerAI Notebook Analysis
 
-Built for developers familiar with IBM Power systems that are looking to leverage IBM's new PowerAI offering for machine learning. PowerAi offers 30% faster computation time against competitors.
+Built for developers familiar with IBM Power systems that are looking to leverage IBM's new PowerAI offering for machine learning.
 
 By Rich Hagarty, Scott D'Angelo
 
