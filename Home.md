@@ -21,15 +21,19 @@ From this scenario, you’ll learn how to create a dashDB warehouse that contain
 ## Included components
 
 * IBM Data Science Experience
+
 ** Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
 * IBM Analytics for Apache Spark
+
 ** An open source cluster computing framework optimized for extremely fast and large scale data processing.
 
 * IBM Insights for Twitter
+
 ** Provides sentiment and other enrichments for multiple languages, based on deep natural language processing algorithms from IBM Social Media Analytics.
 
 * IBM dashDB for Analytics
+
 ** A fully managed SQL cloud database service, optimized for data warehouse and analytics workloads.
 
 ## Featured technologies
