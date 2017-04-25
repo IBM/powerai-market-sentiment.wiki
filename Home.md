@@ -12,6 +12,7 @@ From this scenario, you’ll learn how to create a dashDB warehouse that contain
 
 ## Flow
 
+![](https://github.com/IBM/powerai-notebook/blob/master/doc/source/images/architecture.png)
 
 1. The developer adds the Bluemix services needed for this application, dashDB for Analytics, and Insights for Twitter.
 2. The developer creates a notebook within Bluemix by using the DSX Spark Service.
