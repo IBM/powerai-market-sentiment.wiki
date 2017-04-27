@@ -1,12 +1,13 @@
-# PowerAI Notebook Analysis
+# Machine Learning with TensorFlow on PowerAI
+## Faster Machine Learning Algorithm Training with Google TensorFlow on PowerAI
 
-Built for developers familiar with IBM Power systems that are looking to leverage IBM's new PowerAI offering for machine learning.
+This journey will teach developers to, in a single sitting, train a machine learning algorithm using PowerAI virtualization software through Nimbix and see the 30% speed increase in running unsupervised learning iterations over non-Power architecture when using NVIDIA GPUs and CUDA.
 
 By Rich Hagarty, Scott D'Angelo
 
 ## Intro
 
-In this developer journey we will use a Jupyter notebook to showcase an example of machine learning with time series on IBM Power8 systems. The notebook will focus on evalulating the predictability of future financial market values in the "renewable energy" sector by examining related markets and sentiment detected in New York Times news articles.
+Built for developers familiar with IBM Power systems that are looking to leverage IBM's new PowerAI offering for machine learning. In this developer journey we will use a Jupyter notebook to showcase an example of machine learning with time series on IBM Power8 systems. The notebook will focus on evaluating the predictability of future financial market values in the "renewable energy" sector by examining related markets and sentiment detected in New York Times news articles.
 
 When the reader has completed this journey, they will understand how to:
 
