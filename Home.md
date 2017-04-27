@@ -22,7 +22,7 @@ The intended audience for this journey is application developers who need to eff
 
 ![](https://github.com/IBM/powerai-notebook/blob/master/doc/source/images/architecture.png)
 
-1. The developer loads the provided notebook, 1b which is run on a PowerAI system.
+1. The developer loads the provided notebook, which is run on a PowerAI system.
 2. As the notebook is run, data is used from the "New York Times" and "Market Data".
 3. The notebook also uses Watson Natural Language Understanding.
 4. Lastly, the notebook uses TensorFlow and Machine Learning to develop models and predictions.
